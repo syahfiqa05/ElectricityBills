@@ -27,7 +27,7 @@
             android:layout_marginTop="24dp"
             android:contentDescription="Student profile picture"
             android:scaleType="centerCrop"
-            android:src="@drawable/profile_photo"/>
+            android:src="@drawable/profile_photo" />
 
         <TextView
             android:layout_width="match_parent"
@@ -78,7 +78,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:lineSpacingExtra="6dp"
-            android:text="1. Open the bill calculator.\n\n2. Select the billing month from January to December.\n\n3. Enter electricity usage between 1 and 1000 kWh.\n\n4. Choose a rebate between 0% and 5%.\n\n5. Calculate the bill. The total charges and final cost after rebate appear on the same screen.\n\n6. Save the bill to keep a record on your device.\n\n7. Open the bill history to see each saved month and final cost.\n\n8. Tap a record to view its month, usage, total charges, rebate, and final cost. Use the available edit or delete action to manage the record."
+            android:text="1. Tap Calculator in the bottom navigation bar.\n\n2. Select the billing month from January to December.\n\n3. Enter electricity usage between 1 and 1000 kWh.\n\n4. Move the slider to choose a rebate between 0% and 5%.\n\n5. Tap Calculate. The total charges and final cost after rebate appear on the same screen.\n\n6. Tap Save Bill to store the bill on your device.\n\n7. Tap History in the bottom navigation bar to see saved months and final costs.\n\n8. Tap a saved bill to view its month, electricity usage, total charges, rebate, and final cost.\n\n9. Tap Edit Bill to change the record, then tap Update Bill to save the changes. To remove a record, tap Delete Bill and follow the confirmation prompt.\n\n10. Tap About in the bottom navigation bar to view student information, these instructions, and the application website."
             android:textColor="#263238"
             android:textSize="16sp" />
 
@@ -98,6 +98,7 @@
             android:autoLink="web"
             android:linksClickable="true"
             android:paddingVertical="12dp"
+            android:text="https://github.com/syahfiqa05/ElectricityBills"
             android:textColorLink="#1565C0"
             android:textSize="16sp" />
 
