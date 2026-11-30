@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FB"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Electricity Bill"
+            android:textColor="#17365D"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Student profile picture"
+            android:scaleType="centerCrop"
+            android:src="@drawable/profile_photo"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Student Information"
+            android:textColor="#17365D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="6dp"
+            android:text="Full name: NUR SYAHFIQA BINTI SYAHRUL\nStudent ID: 2024246212\nCourse code: ICT602\nCourse name: CDCS240"
+            android:textColor="#263238"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="About the App"
+            android:textColor="#17365D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="This app estimates monthly electricity bills based on electricity usage and a rebate percentage. It allows users to save bill records on their device and view, edit, or delete them."
+            android:textColor="#263238"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="How to Use"
+            android:textColor="#17365D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="6dp"
+            android:text="1. Open the bill calculator.\n\n2. Select the billing month from January to December.\n\n3. Enter electricity usage between 1 and 1000 kWh.\n\n4. Choose a rebate between 0% and 5%.\n\n5. Calculate the bill. The total charges and final cost after rebate appear on the same screen.\n\n6. Save the bill to keep a record on your device.\n\n7. Open the bill history to see each saved month and final cost.\n\n8. Tap a record to view its month, usage, total charges, rebate, and final cost. Use the available edit or delete action to manage the record."
+            android:textColor="#263238"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Application Website"
+            android:textColor="#17365D"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:paddingVertical="12dp"
+            android:textColorLink="#1565C0"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="© 2026 NUR SYAHFIQA BINTI SYAHRUL. All rights reserved."
+            android:textColor="#546E7A"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
